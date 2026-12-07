@@ -1,0 +1,45 @@
+{
+  "certificate_id": "C02",
+  "k_range": [
+    2,
+    6
+  ],
+  "records": [
+    {
+      "k": 2,
+      "largest_prime": 7,
+      "odd_omega_min": 3,
+      "odd_primorial_bit_length": 7,
+      "odd_primorial_digits": 3
+    },
+    {
+      "k": 3,
+      "largest_prime": 23,
+      "odd_omega_min": 8,
+      "odd_primorial_bit_length": 27,
+      "odd_primorial_digits": 9
+    },
+    {
+      "k": 4,
+      "largest_prime": 79,
+      "odd_omega_min": 21,
+      "odd_primorial_bit_length": 101,
+      "odd_primorial_digits": 31
+    },
+    {
+      "k": 5,
+      "largest_prime": 257,
+      "odd_omega_min": 54,
+      "odd_primorial_bit_length": 342,
+      "odd_primorial_digits": 103
+    },
+    {
+      "k": 6,
+      "largest_prime": 821,
+      "odd_omega_min": 141,
+      "odd_primorial_bit_length": 1124,
+      "odd_primorial_digits": 339
+    }
+  ],
+  "title": "Exact Odd k-Perfect Primorial Barriers (p >= 3, 2 <= k <= 6)"
+}

@@ -1,0 +1,83 @@
+{
+  "certificate_id": "C09",
+  "non_integer_count": 29,
+  "samples": [
+    {
+      "is_multiperfect": false,
+      "p_w": 2,
+      "sigma_over_n_floor": 1,
+      "w": 1
+    },
+    {
+      "is_multiperfect": true,
+      "p_w": 3,
+      "sigma_over_n_floor": 2,
+      "w": 2
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 5,
+      "sigma_over_n_floor": 2,
+      "w": 3
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 7,
+      "sigma_over_n_floor": 2,
+      "w": 4
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 11,
+      "sigma_over_n_floor": 2,
+      "w": 5
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 13,
+      "sigma_over_n_floor": 3,
+      "w": 6
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 17,
+      "sigma_over_n_floor": 3,
+      "w": 7
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 19,
+      "sigma_over_n_floor": 3,
+      "w": 8
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 23,
+      "sigma_over_n_floor": 3,
+      "w": 9
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 29,
+      "sigma_over_n_floor": 3,
+      "w": 10
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 31,
+      "sigma_over_n_floor": 4,
+      "w": 11
+    },
+    {
+      "is_multiperfect": false,
+      "p_w": 37,
+      "sigma_over_n_floor": 4,
+      "w": 12
+    }
+  ],
+  "title": "Squarefree Primorial Non-Integrality Contrast (w = 1..30, w=2 yields n=6 unique)",
+  "total_checked": 30,
+  "unique_multiperfect_primorial_w": [
+    2
+  ]
+}

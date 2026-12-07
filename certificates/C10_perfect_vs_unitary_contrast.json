@@ -1,0 +1,36 @@
+{
+  "certificate_id": "C10",
+  "n120_classical_k": 3,
+  "n120_unitary_ratio": "9/5",
+  "title": "Classical sigma(n) vs Unitary sigma*(n) Contrast (Bridge to Breakthrough #9 Erdos1052)",
+  "unitary_perfect_records": [
+    {
+      "classical_is_integer": true,
+      "classical_sigma_over_n": "2",
+      "is_unitary_2_perfect": true,
+      "n": 6,
+      "unitary_k": 2
+    },
+    {
+      "classical_is_integer": false,
+      "classical_sigma_over_n": "14/5",
+      "is_unitary_2_perfect": true,
+      "n": 60,
+      "unitary_k": 2
+    },
+    {
+      "classical_is_integer": false,
+      "classical_sigma_over_n": "13/5",
+      "is_unitary_2_perfect": true,
+      "n": 90,
+      "unitary_k": 2
+    },
+    {
+      "classical_is_integer": false,
+      "classical_sigma_over_n": "254/65",
+      "is_unitary_2_perfect": true,
+      "n": 87360,
+      "unitary_k": 2
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "all_broken": false,
+  "certificate_id": "C16",
+  "records": [
+    {
+      "broken": 4,
+      "k": 2,
+      "n_str": "6",
+      "probes": 4
+    },
+    {
+      "broken": 4,
+      "k": 2,
+      "n_str": "28",
+      "probes": 4
+    },
+    {
+      "broken": 4,
+      "k": 2,
+      "n_str": "496",
+      "probes": 4
+    },
+    {
+      "broken": 4,
+      "k": 2,
+      "n_str": "8128",
+      "probes": 4
+    },
+    {
+      "broken": 4,
+      "k": 2,
+      "n_str": "33550336",
+      "probes": 4
+    },
+    {
+      "broken": 4,
+      "k": 2,
+      "n_str": "8589869056",
+      "probes": 4
+    },
+    {
+      "broken": 4,
+      "k": 2,
+      "n_str": "137438691328",
+      "probes": 4
+    },
+    {
+      "broken": 6,
+      "k": 3,
+      "n_str": "120",
+      "probes": 6
+    },
+    {
+      "broken": 6,
+      "k": 3,
+      "n_str": "672",
+      "probes": 6
+    },
+    {
+      "broken": 8,
+      "k": 3,
+      "n_str": "523776",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 3,
+      "n_str": "459818240",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 3,
+      "n_str": "1476304896",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 3,
+      "n_str": "51001180160",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "30240",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "32760",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "2178540",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "23569920",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "45532800",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "142990848",
+      "probes": 8
+    },
+    {
+      "broken": 7,
+      "k": 4,
+      "n_str": "1379454720",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "43861478400",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "66433720320",
+      "probes": 8
+    },
+    {
+      "broken": 7,
+      "k": 4,
+      "n_str": "153003540480",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "403031236608",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "704575228896",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "181742883469056",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 4,
+      "n_str": "20158185857531904",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 5,
+      "n_str": "14182439040",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 5,
+      "n_str": "31998395520",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 5,
+      "n_str": "518666803200",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 5,
+      "n_str": "13661860101120",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 5,
+      "n_str": "30823866178560",
+      "probes": 8
+    },
+    {
+      "broken": 8,
+      "k": 5,
+      "n_str": "740344994887680",
+      "probes": 8
+    }
+  ],
+  "title": "Adversarial Prime-Exponent Mutation Rigidity Across All Verified Multiperfects",
+  "total_broken": 230,
+  "total_probes": 232
+}

@@ -1,0 +1,51 @@
+{
+  "abundant_count": 49481,
+  "certificate_id": "C04",
+  "deficient_count": 150515,
+  "limit": 200000,
+  "multiperfect_count": 8,
+  "multiperfects_found": [
+    {
+      "k": 2,
+      "n": 6,
+      "sigma_n": 12
+    },
+    {
+      "k": 2,
+      "n": 28,
+      "sigma_n": 56
+    },
+    {
+      "k": 3,
+      "n": 120,
+      "sigma_n": 360
+    },
+    {
+      "k": 2,
+      "n": 496,
+      "sigma_n": 992
+    },
+    {
+      "k": 3,
+      "n": 672,
+      "sigma_n": 2016
+    },
+    {
+      "k": 2,
+      "n": 8128,
+      "sigma_n": 16256
+    },
+    {
+      "k": 4,
+      "n": 30240,
+      "sigma_n": 120960
+    },
+    {
+      "k": 4,
+      "n": 32760,
+      "sigma_n": 131040
+    }
+  ],
+  "odd_abundant_count": 391,
+  "title": "Exhaustive Integer Divisor-Sum Sieve (1 <= n <= 200,000)"
+}

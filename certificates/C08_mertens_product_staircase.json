@@ -1,0 +1,93 @@
+{
+  "certificate_id": "C08",
+  "floor_at_w150": 12,
+  "max_prime_w150": 863,
+  "max_w": 150,
+  "samples": [
+    {
+      "exceeds_floor_strict": false,
+      "floor_mertens_product": 2,
+      "p_w": 2,
+      "w": 1
+    },
+    {
+      "exceeds_floor_strict": false,
+      "floor_mertens_product": 3,
+      "p_w": 3,
+      "w": 2
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 3,
+      "p_w": 5,
+      "w": 3
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 4,
+      "p_w": 7,
+      "w": 4
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 5,
+      "p_w": 13,
+      "w": 6
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 6,
+      "p_w": 23,
+      "w": 9
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 7,
+      "p_w": 43,
+      "w": 14
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 8,
+      "p_w": 79,
+      "w": 22
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 9,
+      "p_w": 149,
+      "w": 35
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 10,
+      "p_w": 257,
+      "w": 55
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 11,
+      "p_w": 461,
+      "w": 89
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 11,
+      "p_w": 541,
+      "w": 100
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 11,
+      "p_w": 691,
+      "w": 125
+    },
+    {
+      "exceeds_floor_strict": true,
+      "floor_mertens_product": 12,
+      "p_w": 863,
+      "w": 150
+    }
+  ],
+  "title": "Exact Rational Mertens Product Staircase Across First 150 Primes"
+}

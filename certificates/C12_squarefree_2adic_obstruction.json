@@ -1,0 +1,70 @@
+{
+  "all_odd_squarefree_impossible_below_pow2": true,
+  "certificate_id": "C12",
+  "records": [
+    {
+      "max_odd_squarefree_ratio_den": 3,
+      "max_odd_squarefree_ratio_num": 4,
+      "r_odd_primes": 1,
+      "required_k_divisibility_pow2": 2,
+      "strictly_below_pow2": true
+    },
+    {
+      "max_odd_squarefree_ratio_den": 5,
+      "max_odd_squarefree_ratio_num": 8,
+      "r_odd_primes": 2,
+      "required_k_divisibility_pow2": 4,
+      "strictly_below_pow2": true
+    },
+    {
+      "max_odd_squarefree_ratio_den": 35,
+      "max_odd_squarefree_ratio_num": 64,
+      "r_odd_primes": 3,
+      "required_k_divisibility_pow2": 8,
+      "strictly_below_pow2": true
+    },
+    {
+      "max_odd_squarefree_ratio_den": 385,
+      "max_odd_squarefree_ratio_num": 768,
+      "r_odd_primes": 4,
+      "required_k_divisibility_pow2": 16,
+      "strictly_below_pow2": true
+    },
+    {
+      "max_odd_squarefree_ratio_den": 715,
+      "max_odd_squarefree_ratio_num": 1536,
+      "r_odd_primes": 5,
+      "required_k_divisibility_pow2": 32,
+      "strictly_below_pow2": true
+    },
+    {
+      "max_odd_squarefree_ratio_den": 12155,
+      "max_odd_squarefree_ratio_num": 27648,
+      "r_odd_primes": 6,
+      "required_k_divisibility_pow2": 64,
+      "strictly_below_pow2": true
+    },
+    {
+      "max_odd_squarefree_ratio_den": 46189,
+      "max_odd_squarefree_ratio_num": 110592,
+      "r_odd_primes": 7,
+      "required_k_divisibility_pow2": 128,
+      "strictly_below_pow2": true
+    },
+    {
+      "max_odd_squarefree_ratio_den": 1062347,
+      "max_odd_squarefree_ratio_num": 2654208,
+      "r_odd_primes": 8,
+      "required_k_divisibility_pow2": 256,
+      "strictly_below_pow2": true
+    },
+    {
+      "max_odd_squarefree_ratio_den": 30808063,
+      "max_odd_squarefree_ratio_num": 79626240,
+      "r_odd_primes": 9,
+      "required_k_divisibility_pow2": 512,
+      "strictly_below_pow2": true
+    }
+  ],
+  "title": "Squarefree Multiperfect 2-Adic Parity Impossibility Audit (Odd & Even)"
+}

@@ -1,0 +1,6 @@
+{
+  "certificate_id": "C13",
+  "coprime_pairs_exact": true,
+  "noncoprime_strictly_submultiplicative": true,
+  "title": "Exact Multiplicativity Verification on Coprime vs Non-Coprime Pairs"
+}

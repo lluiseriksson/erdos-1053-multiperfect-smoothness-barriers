@@ -1,0 +1,271 @@
+{
+  "all_divisibility_verified": true,
+  "certificate_id": "C06",
+  "records": [
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 2,
+      "n_str": "6",
+      "odd_prime_odd_exp_count": 1,
+      "v2_from_odd_prime_odd_exps": 2,
+      "v2_of_n": 1
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 2,
+      "n_str": "28",
+      "odd_prime_odd_exp_count": 1,
+      "v2_from_odd_prime_odd_exps": 3,
+      "v2_of_n": 2
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 2,
+      "n_str": "496",
+      "odd_prime_odd_exp_count": 1,
+      "v2_from_odd_prime_odd_exps": 5,
+      "v2_of_n": 4
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 2,
+      "n_str": "8128",
+      "odd_prime_odd_exp_count": 1,
+      "v2_from_odd_prime_odd_exps": 7,
+      "v2_of_n": 6
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 2,
+      "n_str": "33550336",
+      "odd_prime_odd_exp_count": 1,
+      "v2_from_odd_prime_odd_exps": 13,
+      "v2_of_n": 12
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 2,
+      "n_str": "8589869056",
+      "odd_prime_odd_exp_count": 1,
+      "v2_from_odd_prime_odd_exps": 17,
+      "v2_of_n": 16
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 2,
+      "n_str": "137438691328",
+      "odd_prime_odd_exp_count": 1,
+      "v2_from_odd_prime_odd_exps": 19,
+      "v2_of_n": 18
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 3,
+      "n_str": "120",
+      "odd_prime_odd_exp_count": 2,
+      "v2_from_odd_prime_odd_exps": 3,
+      "v2_of_n": 3
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 3,
+      "n_str": "672",
+      "odd_prime_odd_exp_count": 2,
+      "v2_from_odd_prime_odd_exps": 5,
+      "v2_of_n": 5
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 3,
+      "n_str": "523776",
+      "odd_prime_odd_exp_count": 3,
+      "v2_from_odd_prime_odd_exps": 9,
+      "v2_of_n": 9
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 3,
+      "n_str": "459818240",
+      "odd_prime_odd_exp_count": 5,
+      "v2_from_odd_prime_odd_exps": 8,
+      "v2_of_n": 8
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 3,
+      "n_str": "1476304896",
+      "odd_prime_odd_exp_count": 4,
+      "v2_from_odd_prime_odd_exps": 13,
+      "v2_of_n": 13
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 3,
+      "n_str": "51001180160",
+      "odd_prime_odd_exp_count": 5,
+      "v2_from_odd_prime_odd_exps": 14,
+      "v2_of_n": 14
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "30240",
+      "odd_prime_odd_exp_count": 3,
+      "v2_from_odd_prime_odd_exps": 7,
+      "v2_of_n": 5
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "32760",
+      "odd_prime_odd_exp_count": 3,
+      "v2_from_odd_prime_odd_exps": 5,
+      "v2_of_n": 3
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "2178540",
+      "odd_prime_odd_exp_count": 3,
+      "v2_from_odd_prime_odd_exps": 4,
+      "v2_of_n": 2
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "23569920",
+      "odd_prime_odd_exp_count": 4,
+      "v2_from_odd_prime_odd_exps": 11,
+      "v2_of_n": 9
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "45532800",
+      "odd_prime_odd_exp_count": 3,
+      "v2_from_odd_prime_odd_exps": 9,
+      "v2_of_n": 7
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "142990848",
+      "odd_prime_odd_exp_count": 4,
+      "v2_from_odd_prime_odd_exps": 11,
+      "v2_of_n": 9
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "1379454720",
+      "odd_prime_odd_exp_count": 6,
+      "v2_from_odd_prime_odd_exps": 10,
+      "v2_of_n": 8
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "43861478400",
+      "odd_prime_odd_exp_count": 4,
+      "v2_from_odd_prime_odd_exps": 12,
+      "v2_of_n": 10
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "66433720320",
+      "odd_prime_odd_exp_count": 5,
+      "v2_from_odd_prime_odd_exps": 15,
+      "v2_of_n": 13
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "153003540480",
+      "odd_prime_odd_exp_count": 6,
+      "v2_from_odd_prime_odd_exps": 16,
+      "v2_of_n": 14
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "403031236608",
+      "odd_prime_odd_exp_count": 5,
+      "v2_from_odd_prime_odd_exps": 15,
+      "v2_of_n": 13
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "704575228896",
+      "odd_prime_odd_exp_count": 1,
+      "v2_from_odd_prime_odd_exps": 7,
+      "v2_of_n": 5
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "181742883469056",
+      "odd_prime_odd_exp_count": 4,
+      "v2_from_odd_prime_odd_exps": 10,
+      "v2_of_n": 8
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 4,
+      "n_str": "20158185857531904",
+      "odd_prime_odd_exp_count": 4,
+      "v2_from_odd_prime_odd_exps": 16,
+      "v2_of_n": 14
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 5,
+      "n_str": "14182439040",
+      "odd_prime_odd_exp_count": 4,
+      "v2_from_odd_prime_odd_exps": 7,
+      "v2_of_n": 7
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 5,
+      "n_str": "31998395520",
+      "odd_prime_odd_exp_count": 5,
+      "v2_from_odd_prime_odd_exps": 7,
+      "v2_of_n": 7
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 5,
+      "n_str": "518666803200",
+      "odd_prime_odd_exp_count": 4,
+      "v2_from_odd_prime_odd_exps": 11,
+      "v2_of_n": 11
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 5,
+      "n_str": "13661860101120",
+      "odd_prime_odd_exp_count": 5,
+      "v2_from_odd_prime_odd_exps": 10,
+      "v2_of_n": 10
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 5,
+      "n_str": "30823866178560",
+      "odd_prime_odd_exp_count": 6,
+      "v2_from_odd_prime_odd_exps": 10,
+      "v2_of_n": 10
+    },
+    {
+      "all_p_plus_1_divides_sigma": true,
+      "k": 5,
+      "n_str": "740344994887680",
+      "odd_prime_odd_exp_count": 5,
+      "v2_from_odd_prime_odd_exps": 11,
+      "v2_of_n": 11
+    }
+  ],
+  "title": "Euler Power-Propagation Divisibility & 2-Adic Valuation Accounting"
+}

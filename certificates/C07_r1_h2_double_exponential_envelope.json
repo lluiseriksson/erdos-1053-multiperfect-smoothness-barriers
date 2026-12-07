@@ -1,0 +1,46 @@
+{
+  "certificate_id": "C07",
+  "records": [
+    {
+      "k": 2,
+      "max_n_bits": 37,
+      "max_n_str": "137438691328",
+      "min_n_bits": 3,
+      "min_n_str": "6",
+      "omega_min_k": 2,
+      "primorial_bits": 3,
+      "two_pow_k": 4
+    },
+    {
+      "k": 3,
+      "max_n_bits": 36,
+      "max_n_str": "51001180160",
+      "min_n_bits": 7,
+      "min_n_str": "120",
+      "omega_min_k": 3,
+      "primorial_bits": 5,
+      "two_pow_k": 8
+    },
+    {
+      "k": 4,
+      "max_n_bits": 55,
+      "max_n_str": "20158185857531904",
+      "min_n_bits": 15,
+      "min_n_str": "30240",
+      "omega_min_k": 4,
+      "primorial_bits": 8,
+      "two_pow_k": 16
+    },
+    {
+      "k": 5,
+      "max_n_bits": 50,
+      "max_n_str": "740344994887680",
+      "min_n_bits": 34,
+      "min_n_str": "14182439040",
+      "omega_min_k": 6,
+      "primorial_bits": 15,
+      "two_pow_k": 32
+    }
+  ],
+  "title": "Bit-Length Growth of k-Perfects vs Primorials and 2^k Envelope (Erdos1053.R1.H2)"
+}

@@ -1,0 +1,338 @@
+{
+  "all_positive_margins": true,
+  "certificate_id": "C05",
+  "count": 33,
+  "records": [
+    {
+      "efficiency_den": 3,
+      "efficiency_num": 2,
+      "k": 2,
+      "margin_den": 1,
+      "margin_num": 1,
+      "margin_strictly_positive": true,
+      "n_str": "6",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 7,
+      "efficiency_num": 6,
+      "k": 2,
+      "margin_den": 3,
+      "margin_num": 1,
+      "margin_strictly_positive": true,
+      "n_str": "28",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 31,
+      "efficiency_num": 30,
+      "k": 2,
+      "margin_den": 15,
+      "margin_num": 1,
+      "margin_strictly_positive": true,
+      "n_str": "496",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 127,
+      "efficiency_num": 126,
+      "k": 2,
+      "margin_den": 63,
+      "margin_num": 1,
+      "margin_strictly_positive": true,
+      "n_str": "8128",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 8191,
+      "efficiency_num": 8190,
+      "k": 2,
+      "margin_den": 4095,
+      "margin_num": 1,
+      "margin_strictly_positive": true,
+      "n_str": "33550336",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 131071,
+      "efficiency_num": 131070,
+      "k": 2,
+      "margin_den": 65535,
+      "margin_num": 1,
+      "margin_strictly_positive": true,
+      "n_str": "8589869056",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 524287,
+      "efficiency_num": 524286,
+      "k": 2,
+      "margin_den": 262143,
+      "margin_num": 1,
+      "margin_strictly_positive": true,
+      "n_str": "137438691328",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 5,
+      "efficiency_num": 4,
+      "k": 3,
+      "margin_den": 4,
+      "margin_num": 3,
+      "margin_strictly_positive": true,
+      "n_str": "120",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 7,
+      "efficiency_num": 6,
+      "k": 3,
+      "margin_den": 2,
+      "margin_num": 1,
+      "margin_strictly_positive": true,
+      "n_str": "672",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 341,
+      "efficiency_num": 300,
+      "k": 3,
+      "margin_den": 100,
+      "margin_num": 41,
+      "margin_strictly_positive": true,
+      "n_str": "523776",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 1796165,
+      "efficiency_num": 1679616,
+      "k": 3,
+      "margin_den": 559872,
+      "margin_num": 116549,
+      "margin_strictly_positive": true,
+      "n_str": "459818240",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 60071,
+      "efficiency_num": 52920,
+      "k": 3,
+      "margin_den": 17640,
+      "margin_num": 7151,
+      "margin_strictly_positive": true,
+      "n_str": "1476304896",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 622573,
+      "efficiency_num": 583200,
+      "k": 3,
+      "margin_den": 194400,
+      "margin_num": 39373,
+      "margin_strictly_positive": true,
+      "n_str": "51001180160",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 35,
+      "efficiency_num": 32,
+      "k": 4,
+      "margin_den": 8,
+      "margin_num": 3,
+      "margin_strictly_positive": true,
+      "n_str": "30240",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 455,
+      "efficiency_num": 384,
+      "k": 4,
+      "margin_den": 96,
+      "margin_num": 71,
+      "margin_strictly_positive": true,
+      "n_str": "32760",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 8645,
+      "efficiency_num": 6912,
+      "k": 4,
+      "margin_den": 1728,
+      "margin_num": 1733,
+      "margin_strictly_positive": true,
+      "n_str": "2178540",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 341,
+      "efficiency_num": 320,
+      "k": 4,
+      "margin_den": 80,
+      "margin_num": 21,
+      "margin_strictly_positive": true,
+      "n_str": "23569920",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 527,
+      "efficiency_num": 512,
+      "k": 4,
+      "margin_den": 128,
+      "margin_num": 15,
+      "margin_strictly_positive": true,
+      "n_str": "45532800",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 31031,
+      "efficiency_num": 28800,
+      "k": 4,
+      "margin_den": 7200,
+      "margin_num": 2231,
+      "margin_strictly_positive": true,
+      "n_str": "142990848",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 1796165,
+      "efficiency_num": 1492992,
+      "k": 4,
+      "margin_den": 373248,
+      "margin_num": 303173,
+      "margin_strictly_positive": true,
+      "n_str": "1379454720",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 63457,
+      "efficiency_num": 61952,
+      "k": 4,
+      "margin_den": 15488,
+      "margin_num": 1505,
+      "margin_strictly_positive": true,
+      "n_str": "43861478400",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 60071,
+      "efficiency_num": 56448,
+      "k": 4,
+      "margin_den": 14112,
+      "margin_num": 3623,
+      "margin_strictly_positive": true,
+      "n_str": "66433720320",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 622573,
+      "efficiency_num": 518400,
+      "k": 4,
+      "margin_den": 129600,
+      "margin_num": 104173,
+      "margin_strictly_positive": true,
+      "n_str": "153003540480",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 780923,
+      "efficiency_num": 725760,
+      "k": 4,
+      "margin_den": 181440,
+      "margin_num": 55163,
+      "margin_strictly_positive": true,
+      "n_str": "403031236608",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 26543,
+      "efficiency_num": 25920,
+      "k": 4,
+      "margin_den": 6480,
+      "margin_num": 623,
+      "margin_strictly_positive": true,
+      "n_str": "704575228896",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 84727669,
+      "efficiency_num": 80621568,
+      "k": 4,
+      "margin_den": 20155392,
+      "margin_num": 4106101,
+      "margin_strictly_positive": true,
+      "n_str": "181742883469056",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 146838289,
+      "efficiency_num": 139968000,
+      "k": 4,
+      "margin_den": 34992000,
+      "margin_num": 6870289,
+      "margin_strictly_positive": true,
+      "n_str": "20158185857531904",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 24871,
+      "efficiency_num": 23040,
+      "k": 5,
+      "margin_den": 4608,
+      "margin_num": 1831,
+      "margin_strictly_positive": true,
+      "n_str": "14182439040",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 29393,
+      "efficiency_num": 27648,
+      "k": 5,
+      "margin_den": 27648,
+      "margin_num": 8725,
+      "margin_strictly_positive": true,
+      "n_str": "31998395520",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 53599,
+      "efficiency_num": 51840,
+      "k": 5,
+      "margin_den": 10368,
+      "margin_num": 1759,
+      "margin_strictly_positive": true,
+      "n_str": "518666803200",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 272251,
+      "efficiency_num": 253440,
+      "k": 5,
+      "margin_den": 50688,
+      "margin_num": 18811,
+      "margin_strictly_positive": true,
+      "n_str": "13661860101120",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 3539263,
+      "efficiency_num": 3345408,
+      "k": 5,
+      "margin_den": 3345408,
+      "margin_num": 969275,
+      "margin_strictly_positive": true,
+      "n_str": "30823866178560",
+      "telescoping_holds_all_primes": true
+    },
+    {
+      "efficiency_den": 3269539,
+      "efficiency_num": 3110400,
+      "k": 5,
+      "margin_den": 622080,
+      "margin_num": 159139,
+      "margin_strictly_positive": true,
+      "n_str": "740344994887680",
+      "telescoping_holds_all_primes": true
+    }
+  ],
+  "title": "Exact Telescoping Upper Margin prod(p/(p-1)) - k > 0 Across Verified Multiperfects"
+}

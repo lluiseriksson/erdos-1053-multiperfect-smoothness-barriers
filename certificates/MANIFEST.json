@@ -1,0 +1,71 @@
+{
+  "certificate_count": 16,
+  "certificates": {
+    "C01_primorial_omega_min_table.json": {
+      "bytes": 2732,
+      "sha256": "55fb464c1c8a385e9a4637d843b5fae7db2b51a27d4c208bbbadbf4b694810b7"
+    },
+    "C02_odd_multiperfect_primorial_barriers.json": {
+      "bytes": 920,
+      "sha256": "62a83e87ed78966b1ec18c2a4d91b45ba436f2b7286d9a6cdbcd62c8a10de37d"
+    },
+    "C03_verified_multiperfect_taxonomy.json": {
+      "bytes": 8482,
+      "sha256": "7bcb4c1b1aaf0aa62c6259f58813d09824f421867189c45eba54a18301d7cce5"
+    },
+    "C04_small_sieve_exhaust_200k.json": {
+      "bytes": 784,
+      "sha256": "b6f92fbd47a367e81190bed852a3f526ed60a71ce83cca49e09c706a48879951"
+    },
+    "C05_telescoping_abundance_margin.json": {
+      "bytes": 8474,
+      "sha256": "69bd871c259527658cf557be659edf3da6ca4bc208e728dd85e38a5a13c80466"
+    },
+    "C06_euler_power_propagation_chains.json": {
+      "bytes": 6506,
+      "sha256": "0a25f09528b6ae3a9a3780dd0cd953344f12d8900cee813fd12c937a96232911"
+    },
+    "C07_r1_h2_double_exponential_envelope.json": {
+      "bytes": 992,
+      "sha256": "2b4d633fecab17ddfa61c34107aeeb088a6a2895e608096bd83666040f7f14e6"
+    },
+    "C08_mertens_product_staircase.json": {
+      "bytes": 1794,
+      "sha256": "fc108d32025998043d5661b5547475c860f6dbaa8b3b22173dd907313e6280c4"
+    },
+    "C09_colossally_abundant_primorial_contrast.json": {
+      "bytes": 1514,
+      "sha256": "c14ff6e9db698844e34614a645956d879b455b918d2078c0db2629af8cde33df"
+    },
+    "C10_perfect_vs_unitary_contrast.json": {
+      "bytes": 870,
+      "sha256": "d018ffc3f713210be9ccd4025e371fc15ccb459c14a32b945868ba9d76370e3c"
+    },
+    "C11_min_prime_obstruction_thresholds.json": {
+      "bytes": 1147,
+      "sha256": "0f4b78a0f9fa9e4b19511ed6f591a9706fad23122ebded1e8be17fc8e0196bbf"
+    },
+    "C12_squarefree_2adic_obstruction.json": {
+      "bytes": 2004,
+      "sha256": "03c22dab351ae913c7fae5858e14b00e50cfcb1ce331d6c527a9a5ba1b214248"
+    },
+    "C13_sigma_multiplicativity_audit.json": {
+      "bytes": 192,
+      "sha256": "8071d377a22205b205f51a82d6f07e05ab4ddcae2f45a744f76be962af16aedc"
+    },
+    "C14_odd_abundant_profile.json": {
+      "bytes": 1101,
+      "sha256": "10588b45867736a0473c3a38c87f698758c9f57f5b12f07f1592e5373f79adef"
+    },
+    "C15_lts_erdos1053_metadata.json": {
+      "bytes": 328,
+      "sha256": "7bb4e22357e3631002cf054948cac386281db579747d18b876b6da48a7b7e95f"
+    },
+    "C16_adversarial_exponent_perturbation.json": {
+      "bytes": 3251,
+      "sha256": "8bac9a474defa68a3ba8c1f13dae869989fa2c4d50eb44592e0b145661db587c"
+    }
+  },
+  "project": "erdos-1053-multiperfect-smoothness-barriers",
+  "zero_float_exact_q": true
+}

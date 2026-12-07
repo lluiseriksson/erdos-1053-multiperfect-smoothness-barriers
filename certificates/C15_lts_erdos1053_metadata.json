@@ -1,0 +1,10 @@
+{
+  "certificate_id": "C15",
+  "constructive_init_only": true,
+  "lean_module": "Erdos1053Multiperfect",
+  "lts_open_step": "Erdos1053.erdos_1053.R1.H2",
+  "lts_problem_id": "Erdos1053.erdos_1053",
+  "no_classical_choice": true,
+  "title": "Left-to-Solve Bridge Metadata for Erdos1053.erdos_1053",
+  "zero_float_policy": true
+}

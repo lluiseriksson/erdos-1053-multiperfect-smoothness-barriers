@@ -1,0 +1,69 @@
+{
+  "certificate_id": "C14",
+  "first_odd_abundant": 945,
+  "records": [
+    {
+      "factors": {
+        "3": 3,
+        "5": 1,
+        "7": 1
+      },
+      "n": 945,
+      "ratio": "128/63",
+      "sigma_n": 1920
+    },
+    {
+      "factors": {
+        "3": 2,
+        "5": 2,
+        "7": 1
+      },
+      "n": 1575,
+      "ratio": "3224/1575",
+      "sigma_n": 3224
+    },
+    {
+      "factors": {
+        "3": 2,
+        "5": 1,
+        "7": 2
+      },
+      "n": 2205,
+      "ratio": "494/245",
+      "sigma_n": 4446
+    },
+    {
+      "factors": {
+        "3": 4,
+        "5": 1,
+        "7": 1
+      },
+      "n": 2835,
+      "ratio": "1936/945",
+      "sigma_n": 5808
+    },
+    {
+      "factors": {
+        "11": 1,
+        "3": 2,
+        "5": 1,
+        "7": 1
+      },
+      "n": 3465,
+      "ratio": "832/385",
+      "sigma_n": 7488
+    },
+    {
+      "factors": {
+        "13": 1,
+        "3": 2,
+        "5": 1,
+        "7": 1
+      },
+      "n": 4095,
+      "ratio": "32/15",
+      "sigma_n": 8736
+    }
+  ],
+  "title": "Smallest Odd Abundant Integers vs k=2 Integrity Threshold"
+}

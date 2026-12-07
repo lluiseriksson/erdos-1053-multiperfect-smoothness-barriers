@@ -1,0 +1,68 @@
+{
+  "certificate_id": "C11",
+  "records": [
+    {
+      "p_min": 2,
+      "thresholds": {
+        "k_2": {
+          "last_prime": 3,
+          "w_min": 2
+        },
+        "k_3": {
+          "last_prime": 5,
+          "w_min": 3
+        }
+      }
+    },
+    {
+      "p_min": 3,
+      "thresholds": {
+        "k_2": {
+          "last_prime": 7,
+          "w_min": 3
+        },
+        "k_3": {
+          "last_prime": 23,
+          "w_min": 8
+        }
+      }
+    },
+    {
+      "p_min": 5,
+      "thresholds": {
+        "k_2": {
+          "last_prime": 23,
+          "w_min": 7
+        },
+        "k_3": {
+          "last_prime": 149,
+          "w_min": 33
+        }
+      }
+    },
+    {
+      "p_min": 7,
+      "thresholds": {
+        "k_2": {
+          "last_prime": 61,
+          "w_min": 15
+        },
+        "k_3": {
+          "last_prime": 541,
+          "w_min": 97
+        }
+      }
+    },
+    {
+      "p_min": 11,
+      "thresholds": {
+        "k_2": {
+          "last_prime": 127,
+          "w_min": 27
+        },
+        "k_3": null
+      }
+    }
+  ],
+  "title": "Minimum Distinct Prime Count Required When All Primes p >= p_min"
+}

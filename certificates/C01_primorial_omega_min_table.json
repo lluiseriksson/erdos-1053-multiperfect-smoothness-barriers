@@ -1,0 +1,110 @@
+{
+  "certificate_id": "C01",
+  "k_range": [
+    2,
+    11
+  ],
+  "records": [
+    {
+      "abundance_ceiling_den_digits": 1,
+      "abundance_ceiling_num_digits": 1,
+      "k": 2,
+      "largest_prime": 3,
+      "omega_min": 2,
+      "primorial_bit_length": 3,
+      "primorial_digits": 1,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 1,
+      "abundance_ceiling_num_digits": 2,
+      "k": 3,
+      "largest_prime": 5,
+      "omega_min": 3,
+      "primorial_bit_length": 5,
+      "primorial_digits": 2,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 1,
+      "abundance_ceiling_num_digits": 2,
+      "k": 4,
+      "largest_prime": 7,
+      "omega_min": 4,
+      "primorial_bit_length": 8,
+      "primorial_digits": 3,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 3,
+      "abundance_ceiling_num_digits": 4,
+      "k": 5,
+      "largest_prime": 13,
+      "omega_min": 6,
+      "primorial_bit_length": 15,
+      "primorial_digits": 5,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 6,
+      "abundance_ceiling_num_digits": 6,
+      "k": 6,
+      "largest_prime": 23,
+      "omega_min": 9,
+      "primorial_bit_length": 28,
+      "primorial_digits": 9,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 12,
+      "abundance_ceiling_num_digits": 13,
+      "k": 7,
+      "largest_prime": 43,
+      "omega_min": 14,
+      "primorial_bit_length": 54,
+      "primorial_digits": 17,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 23,
+      "abundance_ceiling_num_digits": 24,
+      "k": 8,
+      "largest_prime": 79,
+      "omega_min": 22,
+      "primorial_bit_length": 102,
+      "primorial_digits": 31,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 43,
+      "abundance_ceiling_num_digits": 44,
+      "k": 9,
+      "largest_prime": 149,
+      "omega_min": 35,
+      "primorial_bit_length": 190,
+      "primorial_digits": 58,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 80,
+      "abundance_ceiling_num_digits": 81,
+      "k": 10,
+      "largest_prime": 257,
+      "omega_min": 55,
+      "primorial_bit_length": 343,
+      "primorial_digits": 104,
+      "strictly_exceeds_k": true
+    },
+    {
+      "abundance_ceiling_den_digits": 146,
+      "abundance_ceiling_num_digits": 147,
+      "k": 11,
+      "largest_prime": 461,
+      "omega_min": 89,
+      "primorial_bit_length": 632,
+      "primorial_digits": 191,
+      "strictly_exceeds_k": true
+    }
+  ],
+  "title": "Exact Primorial Smoothness Thresholds omega_min(k) for 2 <= k <= 11"
+}
